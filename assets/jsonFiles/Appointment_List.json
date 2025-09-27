@@ -1,0 +1,21 @@
+
+
+{
+  "appointList": [
+    {"name": "Harsh Kartik",
+    "BP": "₹120/80mmhg",
+    "Date": "14/7/2025",
+    "Time": "",
+    "Doctorname": "Dr.Amit",
+    "Weight":"68"},
+
+    {"name": "Kartik Iyer",
+      "BP": "₹120/85mmhg",
+      "Date": "14/7/2025",
+      "Time": "",
+      "Doctorname": "Dr.Amit",
+      "Weight":"74"
+
+    }
+  ]
+}

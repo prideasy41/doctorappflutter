@@ -1,0 +1,72 @@
+{
+  "Outstanding_list":[
+    {
+      "date": "09-07-2025",
+      "uName": "Kartik Naik",
+      "uId": "5343",
+      "uFees":" 0",
+      "uOutstanding": "3000",
+      "uExercisecount": 1,
+      "uTherapycount": 1,
+      "uPackName": "15 Days"
+    },
+
+    {
+      "date": "09-07-2025",
+      "uName": "Mani Challffam",
+      "uId": "5342",
+      "uFees": "700",
+      "uOutstanding": "15000",
+      "uExercisecount": 1,
+      "uTherapycount": 1,
+      "uPackName": "15 Days"
+    },
+    {
+      "date": "08-07-2025",
+      "uName": "Rohol Kardak",
+      "uId": "5340",
+      "uFees": "0",
+      "uOutstanding": "15000",
+      "uExercisecount": 0,
+      "uTherapycount": 0,
+      "uPackName": "15 Days"
+    },
+    {
+      "date": "08-07-2025",
+      "uName": "Manish Karmarkar",
+      "uId": "5338",
+      "uFees": "2000",
+      "uOutstanding": "17000",
+      "uExercisecount": 0,
+      "uTherapycount": 0,
+      "uPackName": "15 Days"
+    },{
+      "date": "05-07-2025",
+      "uName": "Vijay Roy",
+      "uId": "5336",
+      "uFees": "500",
+      "uOutstanding": "20000",
+      "uExercisecount": 3,
+      "uTherapycount": 3,
+      "uPackName": "15 Days"
+    },{
+      "date": "10-07-2025",
+      "uName": "Rani Desai",
+      "uId": "5352",
+      "uFees": "100",
+      "uOutstanding": "5000",
+      "uExercisecount": 0,
+      "uTherapycount": 0,
+      "uPackName": "15 Days"
+    },{
+      "date": "01-07-2025",
+      "uName": "Manisha shetty",
+      "uId": "5341",
+      "uFees": "700",
+      "uOutstanding": "15000",
+      "uExercisecount": 1,
+      "uTherapycount": 1,
+      "uPackName": "15 Days"
+    }
+  ]
+}

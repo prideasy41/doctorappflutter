@@ -1,0 +1,22 @@
+
+const  mobileHints="Enter Mobile Number";
+const  passwordHint="Enter Password";
+const  captchaHint= "Enter Captcha code ";
+const  patientnameHint="Enter Patient Name";
+const  addressHint="Enter Address";
+const  emailHint="Enter Email";
+const DobHint="Select Your Date of Birth";
+const secondHint="Enter Secondary Contact";
+const selectPatientHint="Search Patient";
+const weightHint="Kg";
+const COhint="Search CO";
+const HOhint="Search HO";
+const examinHint="Search Examination";
+const treatHint="Search Treatment";
+const ExcerHint="Search Exercise";
+const packetHint= "Please Select Packages";
+const AmountHint="Amount";
+const DescriptionHINT="Description";
+const NoteHint="Write your Note...";
+const DateHint="Select Date ";
+const UserHints="Enter Login_Name";

@@ -1,0 +1,14 @@
+{
+  "exercise_list": [
+    {"name": "Karunakar",
+      "note": "First exercise",
+      "date": "14-07-2025",
+      "time": "07:27:19"
+    },
+    {"name": "Karunakar",
+      "note": "Second exercise",
+      "date": "15-07-2025",
+      "time": "04:56:40"
+    }
+  ]
+}

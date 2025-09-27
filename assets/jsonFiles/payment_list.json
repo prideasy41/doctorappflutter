@@ -1,0 +1,47 @@
+{
+ "paymentList" :
+ [
+   {
+     "name": "Kartik Naik",
+     "date": "12-07-2025",
+     "amount":"₹3000",
+     "description": "PaidCash",
+     "mode": "Cash"
+   },
+   {
+     "name": "Kartik Naik",
+     "date": "13-07-2025",
+     "amount":"₹2000",
+     "description": "PaybollCash",
+     "mode": "Cash"
+   },
+   {
+     "name": "Riyan Mulla",
+     "date": "11-07-2025",
+     "amount":"₹4000",
+     "description": "First Pay",
+     "mode": "Cash"
+   },
+   {
+     "name": "Karunakar",
+     "date": "16-07-2025",
+     "amount":"₹1700",
+     "description": "First Payment",
+     "mode": "Cash"
+   },
+   {
+     "name": "Karunakar",
+     "date": "15-07-2025",
+     "amount":"₹2000",
+     "description": "Second Payment",
+     "mode": "Cash"
+   },
+   {
+     "name": "Kartik Naik",
+     "date": "17-07-2025",
+     "amount":"₹1000",
+     "description": "First Payment",
+     "mode": "Cash"
+   }
+ ]
+}

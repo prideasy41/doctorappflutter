@@ -1,0 +1,12 @@
+
+{
+"doctors":[
+  {"name": "Dr.Sanjeev Kumar"},
+  {"name": "Dr.Arati Ghosh"},
+  {"name": "Dr.Jaya Barman"},
+  {"name": "Dr.Ajit Gupta"},
+  {"name": "Dr.Chandan Roy"},
+  {"name": "Dr.Amit"},
+  {"name": "Dr.Kartik"}
+]
+}

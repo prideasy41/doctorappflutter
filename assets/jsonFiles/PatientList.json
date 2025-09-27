@@ -1,0 +1,57 @@
+{
+  "patients": [
+    {
+      "name": "Garishma Vira",
+      "contact_no": "9536287510",
+      "secondary_contact": "",
+      "address": "Nerul",
+      "gender":"Female",
+      "dob": "",
+      "age": 0
+    },
+
+    {
+      "name": "Karthik",
+      "contact_no":"8296852331" ,
+      "secondary_contact": "8147256497",
+      "address": "Borivali",
+      "gender":"Male",
+      "dob": "",
+      "age": 0
+    },
+
+    {
+      "name": "Namo",
+      "contact_no": "8653565959",
+      "secondary_contact": "8535659589",
+      "address": "Vashi",
+      "gender":"Male",
+      "dob": "",
+      "age": 0
+    },
+    {"name": "Ballu",
+      "contact_no": "7715964434",
+      "secondary_contact": "3356599598",
+      "address": "Nerul",
+      "gender":"Male",
+      "dob": "",
+      "age": 0
+    },
+    {
+      "name": "Sanjay",
+      "contact_no": "8296852133",
+      "secondary_contact": "8215487861",
+      "address": "Belgaum",
+      "gender":"Male",
+      "dob": "",
+      "age": 0
+    },
+    {"name": "Kristiano",
+      "contact_no": "8296852331",
+      "secondary_contact": "8147256497",
+      "address": "Borivali",
+      "gender":"Male",
+      "dob": "","age": 0
+    }
+  ]
+}

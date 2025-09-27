@@ -1,0 +1,7 @@
+{
+  "packages": [
+    {"name":"Package1"},
+    {"name":"Package2"},
+    {"name":"Package 3"}
+  ]
+}

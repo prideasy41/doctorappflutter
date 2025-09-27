@@ -1,0 +1,1 @@
+const Kbaseurl = 'http://198.38.84.166:7002/v1';
